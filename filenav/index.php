@@ -181,7 +181,7 @@
         $imgPath = "/assets/images/icons/afst/normal/png/AquaFolder";
       }
       else{
-        $imgPath = "/assets/images/icons/afst/normal/png/Document";
+        $imgPath = "/assets/images/icons/afst/large/png/Document";
       }
         $inside = "<img src=\"" . $imgPath . "\">";
         echo "
