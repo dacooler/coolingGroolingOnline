@@ -37,7 +37,10 @@
         <div class="wood">
           <div class="wall">
             <div class="speechspeech">
-              <img class="cool" src="./assets/images/window.png">
+              <div class="window">
+                <img class="cool" src="./assets/images/window.png">
+                <img class="cool" src="./assets/images/bricks.jpg">
+              </div>
               <div class="speechContainer">
                 <img src="./assets/images/scroll-top.png">
                 <div class="speech">

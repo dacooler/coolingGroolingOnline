@@ -256,7 +256,38 @@
      width: 180px;
      background-image: url("../assets/images/sky.jpg");
      background-size: 100% 100%;
+     background-attachment: fixed;
+     height: 300px;
+     position: absolute;
+     backface-visibility: hidden;
    }
+
+   .cool+.cool {
+     transform: rotateX(180deg);
+   }
+
+   .window {
+     width: 180px;
+     height: 300px;
+     transition: transform 1s;
+
+     .cool:hover {
+       transform: rotateX(0deg);
+     }
+
+     .cool+.cool:hover {
+       transform: rotateX(180deg);
+     }
+   }
+
+   .window:hover .cool {
+     transform: rotateX(180deg);
+   }
+
+   .window:hover .cool+.cool {
+     transform: rotateX(360deg);
+   }
+
  }
 
  .speechContainer {
