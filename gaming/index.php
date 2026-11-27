@@ -17,7 +17,7 @@
       for ($i= 0; $i <= count($dir) - 1; $i++){
       ?>
       
-      <div class="cubed machine" style="">
+      <div class="cubed machine <?php echo $dir[$i]; ?>" style="">
         <div class="front">
         </div>
         <div>

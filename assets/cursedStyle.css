@@ -255,7 +255,7 @@
    .cool {
      width: 180px;
      background-image: url("../assets/images/sky.jpg");
-     background-size: 100% 100%;
+     background-size: 100vw 100vw;
      background-attachment: fixed;
      height: 300px;
      position: absolute;
