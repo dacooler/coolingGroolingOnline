@@ -167,7 +167,8 @@
   <div class="filecontainer">
   <?php
     for ($i= 0; $i <= count($dir); $i++){
-      if (str_ends_with($dir[$i], "png") || str_ends_with($dir[$i], "jpeg") || str_ends_with($dir[$i], "jpg") || str_ends_with($dir[$i], "gif") || str_ends_with($dir[$i], "webp")){
+      //if (str_ends_with($dir[$i], "png") || str_ends_with($dir[$i], "jpeg") || str_ends_with($dir[$i], "jpg") || str_ends_with($dir[$i], "gif") || str_ends_with($dir[$i], "webp")){
+      if (str_starts_with(mime_content_type($dir[$i]), "image")){
         $imgPath = "./" . $dir[$i];
       }
       else if ($dir[$i] == ".."){
