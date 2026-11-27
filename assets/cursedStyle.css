@@ -251,6 +251,12 @@
    display: flex;
    transition: height 3s;
    max-height: 300px;
+
+   .cool {
+     width: 180px;
+     background-image: url("../assets/images/sky.jpg");
+     background-size: 100% 100%;
+   }
  }
 
  .speechContainer {
@@ -259,6 +265,7 @@
    overflow: visible;
    z-index: 1000;
    width: 238px;
+   height: 500px;
 
  }
 
@@ -285,7 +292,9 @@
 
  }
 
- .speech:hover {
+ .speech:hover,
+ .speechContainer:has(img:hover) .speech,
+ .speechContainer:has(img:hover) .speech p {
    height: 10000px;
  }
 

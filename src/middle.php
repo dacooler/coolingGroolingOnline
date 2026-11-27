@@ -25,7 +25,6 @@
           <div  class="text sheen">
           </div>
         </a>
-        <img class="cool" src="./assets/images/KOLBILD.jpg" width="300" style="display:block;margin:auto">
                 <div class="cube">
                         <div id="c1"><img src="../assets/images/CERTIFIKAT SVARTVIT.jpg"></div>
                         <div id="c2"><img src="../assets/images/wallpaper.jpeg"></div>
@@ -38,7 +37,7 @@
         <div class="wood">
           <div class="wall">
             <div class="speechspeech">
-              <img class="cool" src="./assets/images/CERTIFIKAT SVARTVIT.jpg">
+              <img class="cool" src="./assets/images/window.png">
               <div class="speechContainer">
                 <img src="./assets/images/scroll-top.png">
                 <div class="speech">
@@ -74,6 +73,5 @@
           </div>
           </a>
           <iframe src="./graph/" class="graph"></iframe>
-        <img src="./assets/images/ANI.gif" class="mitten">
       </div>
     </div>

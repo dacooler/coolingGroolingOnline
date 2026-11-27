@@ -8,10 +8,10 @@
       </div>
       <div class="list">
         <p>GAMEES</p>
-        <a href="files/coolGame.jar">COOLGAME</a>
         <a href="https://harald-thorsson.itch.io/robo-os">ROBO-OS</a>
         <a href="https://harald-thorsson.itch.io/rat-paul-elite-boxing">Rat Paul: Elite Boxing</a>
         <a href="https://vancia100.github.io/tripple-trouble/">Tripple Trouble</a>
+        <a href="./gaming/">MORE</a>
         <p>COOL WEBSITES</p>
         <a href="http://thorsson.tplinkdns.com:55744/index.html">THORSSON tplinkdns</a>
         <button href="http://coolinggrooling.online" target="iframe_a" onclick="myFunction()">
