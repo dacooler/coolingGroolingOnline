@@ -178,10 +178,10 @@
         $imgPath = "/assets/images/reload.png";
       }
       else if (is_dir($dir[$i])){
-        $imgPath = "/assets/images/folder.png";
+        $imgPath = "/assets/images/icons/afst/normal/png/AquaFolder";
       }
       else{
-        $imgPath = "/assets/images/file.png";
+        $imgPath = "/assets/images/icons/afst/normal/png/Document";
       }
         $inside = "<img src=\"" . $imgPath . "\">";
         echo "
