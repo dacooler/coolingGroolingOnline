@@ -10,6 +10,9 @@
         "height_difference": 40,
         "css_classes": [
             "table"
+        ],
+        "nestled_levels": [
+            4
         ]
     },
     {

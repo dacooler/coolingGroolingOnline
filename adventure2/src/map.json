@@ -82,6 +82,21 @@
             "y": 0
         },
         "rotation": 30,
-        "id": "hjejhee2"
+        "id": "hjejhee2",
+        "children": [
+            [
+                0,
+                {
+                    "type": "furniture",
+                    "furniture_type": "chair",
+                    "position": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "rotation": -80,
+                    "id": "hjejhee67"
+                }
+            ]
+        ]
     }
 ]

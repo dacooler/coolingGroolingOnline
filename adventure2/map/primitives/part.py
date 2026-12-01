@@ -6,6 +6,15 @@ from .size import Size
 from .style import Style
 
 
+class NestledPart:
+    index: int
+    part: "Part"
+
+    def __init__(self, index: int, part: "Part"):
+        self.index = index
+        self.part = part
+
+
 class Part:
     """Class representing a single part. Has a visual cube and a collision rect."""
     position: Coord
@@ -14,7 +23,7 @@ class Part:
     divs: int
     size: Size
     styles: list[Style]
-    child_parts: list["Part"]
+    child_parts: list[NestledPart]
     tag: str
     child_divs_constructor: Callable[[], HtmlElement]
 
@@ -26,7 +35,7 @@ class Part:
             args: list[str] = [],
             styles: list[Style] = [],
             divs: int = 5,
-            child_parts: list["Part"] = [],
+            child_parts: list[NestledPart] = [],
             tag: str = 'div',
             child_divs_constructor: Callable[[], HtmlElement] = lambda: HtmlElement()):
         self.position = position
@@ -65,7 +74,8 @@ class Part:
 
         children = [self.child_divs_constructor() for _ in range(self.divs)]
 
-        children[-1].children.extend((part.get_visual_cube() for part in self.child_parts))
+        for nestled_child in self.child_parts:
+            children[nestled_child.index].children.append(nestled_child.part.get_visual_cube())
 
         return HtmlElement(
             tag = self.tag,
