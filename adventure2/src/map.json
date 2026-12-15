@@ -76,6 +76,26 @@
     },
     {
         "type": "furniture",
+        "furniture_type": "tree",
+        "position": {
+            "x": 1000,
+            "y": 1000
+        },
+        "rotation": -80,
+        "id": "hjejhee8228"
+    },
+    {
+        "type": "furniture",
+        "furniture_type": "tree",
+        "position": {
+            "x": 1100,
+            "y": 1100
+        },
+        "rotation": -80,
+        "id": "hjejhee8228"
+    },
+    {
+        "type": "furniture",
         "furniture_type": "table",
         "position": {
             "x": 0,

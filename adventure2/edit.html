@@ -411,6 +411,58 @@
         min(
             abs(
                 min(
+                    (var(--movement-x) + 1025.0) * 0.17364817766693041 + (var(--movement-y) + 1050.0) * -0.984807753012208 - 1025.0 + 1000,
+                    0
+                ) *
+                max(
+                    (var(--movement-x) + 1025.0) * 0.17364817766693041 + (var(--movement-y) + 1050.0) * -0.984807753012208 - 1025.0 + 1050,
+                    0
+                )
+            ),
+            0.0
+        ) *
+        min(
+            abs(
+                min(
+                    (var(--movement-y) + 1050.0) * 0.17364817766693041 - (var(--movement-x) + 1025.0) * -0.984807753012208 - 1050.0 + 1000,
+                    0
+                ) *
+                max(
+                    (var(--movement-y) + 1050.0) * 0.17364817766693041 - (var(--movement-x) + 1025.0) * -0.984807753012208 - 1050.0 + 1100,
+                    0
+                )
+            ),
+            0.0
+        ), 
+        min(
+            abs(
+                min(
+                    (var(--movement-x) + 1125.0) * 0.17364817766693041 + (var(--movement-y) + 1150.0) * -0.984807753012208 - 1125.0 + 1100,
+                    0
+                ) *
+                max(
+                    (var(--movement-x) + 1125.0) * 0.17364817766693041 + (var(--movement-y) + 1150.0) * -0.984807753012208 - 1125.0 + 1150,
+                    0
+                )
+            ),
+            0.0
+        ) *
+        min(
+            abs(
+                min(
+                    (var(--movement-y) + 1150.0) * 0.17364817766693041 - (var(--movement-x) + 1125.0) * -0.984807753012208 - 1150.0 + 1100,
+                    0
+                ) *
+                max(
+                    (var(--movement-y) + 1150.0) * 0.17364817766693041 - (var(--movement-x) + 1125.0) * -0.984807753012208 - 1150.0 + 1200,
+                    0
+                )
+            ),
+            0.0
+        ), 
+        min(
+            abs(
+                min(
                     (var(--movement-x) + 30.0) * 0.8660254037844387 + (var(--movement-y) + 50.0) * 0.49999999999999994 - 30.0 + 0,
                     0
                 ) *
@@ -463,11 +515,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-x) + 1412.5) * 0.7071067811865476 + (var(--movement-y) + 432.5) * 0.7071067811865476 - 1412.5 + 1400.0,
+                    (var(--movement-x) + 1412.5) * 0.7071067811865476 + (var(--movement-y) + 432.5) * 0.7071067811865475 - 1412.5 + 1400.0,
                     0
                 ) *
                 max(
-                    (var(--movement-x) + 1412.5) * 0.7071067811865476 + (var(--movement-y) + 432.5) * 0.7071067811865476 - 1412.5 + 1425.0,
+                    (var(--movement-x) + 1412.5) * 0.7071067811865476 + (var(--movement-y) + 432.5) * 0.7071067811865475 - 1412.5 + 1425.0,
                     0
                 )
             ),
@@ -476,11 +528,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-y) + 432.5) * 0.7071067811865476 - (var(--movement-x) + 1412.5) * 0.7071067811865476 - 432.5 + 420.0,
+                    (var(--movement-y) + 432.5) * 0.7071067811865476 - (var(--movement-x) + 1412.5) * 0.7071067811865475 - 432.5 + 420.0,
                     0
                 ) *
                 max(
-                    (var(--movement-y) + 432.5) * 0.7071067811865476 - (var(--movement-x) + 1412.5) * 0.7071067811865476 - 432.5 + 445.0,
+                    (var(--movement-y) + 432.5) * 0.7071067811865476 - (var(--movement-x) + 1412.5) * 0.7071067811865475 - 432.5 + 445.0,
                     0
                 )
             ),
@@ -489,11 +541,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865476 - 612.5 + 600.0,
+                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865475 - 612.5 + 600.0,
                     0
                 ) *
                 max(
-                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865476 - 612.5 + 625.0,
+                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865475 - 612.5 + 625.0,
                     0
                 )
             ),
@@ -502,11 +554,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865476 - 1414.5 + 1402.0,
+                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865475 - 1414.5 + 1402.0,
                     0
                 ) *
                 max(
-                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865476 - 1414.5 + 1427.0,
+                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865475 - 1414.5 + 1427.0,
                     0
                 )
             ),
@@ -515,11 +567,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865476 - 612.5 + 600.0,
+                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865475 - 612.5 + 600.0,
                     0
                 ) *
                 max(
-                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865476 - 612.5 + 625.0,
+                    (var(--movement-x) + 612.5) * 0.7071067811865476 + (var(--movement-y) + 1414.5) * 0.7071067811865475 - 612.5 + 625.0,
                     0
                 )
             ),
@@ -528,11 +580,11 @@
         min(
             abs(
                 min(
-                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865476 - 1414.5 + 1402.0,
+                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865475 - 1414.5 + 1402.0,
                     0
                 ) *
                 max(
-                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865476 - 1414.5 + 1427.0,
+                    (var(--movement-y) + 1414.5) * 0.7071067811865476 - (var(--movement-x) + 612.5) * 0.7071067811865475 - 1414.5 + 1427.0,
                     0
                 )
             ),
@@ -1084,7 +1136,7 @@ form.cubed {
       .furniture a {
   width: 100%;
   height: 100%;
-  display:block;
+  display: block;
 }
 
 .cubed.table {
@@ -1352,6 +1404,26 @@ form.cubed {
   }
 }
 
+.cubed.tree,
+.cubed.tree div {
+  background-image: url("../assets/images/christmas/tree.png");
+  background-size: 100% 100%;
+  background-color: #0000;
+  height: var(--height);
+  width: var(--width);
+}
+
+.cubed.tree {
+  transform-origin: 50% 100%;
+  transform: rotate(45deg) rotateX(-90deg);
+
+  div {
+    top: 0px;
+    transform-origin: 0 50%;
+    transform: rotateY(90deg) translateX(-50%);
+    backface-visibility: visible;
+  }
+}
       .street{
   background-image: linear-gradient(gray, black);
 }
@@ -1401,21 +1473,21 @@ form.cubed {
 <div></div>
 <div></div>
 </div>
-<div class="cubed wall paper2 east " style="left: 800px; top: 400px; --width: 20px; --height: 400px; --depth: 210px; --arg0: url('../assets/images/hello.gif'), url('../assets/images/skit på dig.webp'); --arg1: 100px 100px, 300px 100px; --arg2: 100px 100px, 100px 100px; ">
+<div class="cubed wall paper2 east " style="left: 800px; top: 400px; --width: 20px; --height: 400px; --depth: 210px; --arg0: url('../assets/images/hello.gif'), url('../assets/images/skit pÃ¥ dig.webp'); --arg1: 100px 100px, 300px 100px; --arg2: 100px 100px, 100px 100px; ">
 <div></div>
 <div></div>
 <div></div>
 <div></div>
 <div></div>
 </div>
-<div class="cubed wall paper2 south " style="left: 420px; top: 800px; --width: 60px; --height: 20px; --depth: 210px; --arg0: url('../assets/images/skit på dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
+<div class="cubed wall paper2 south " style="left: 420px; top: 800px; --width: 60px; --height: 20px; --depth: 210px; --arg0: url('../assets/images/skit pÃ¥ dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
 <div></div>
 <div></div>
 <div></div>
 <div></div>
 <div></div>
 </div>
-<div class="cubed wall paper2 south " style="left: 580px; top: 800px; --width: 240px; --height: 20px; --depth: 210px; --arg0: url('../assets/images/skit på dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
+<div class="cubed wall paper2 south " style="left: 580px; top: 800px; --width: 240px; --height: 20px; --depth: 210px; --arg0: url('../assets/images/skit pÃ¥ dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
 <div></div>
 <div></div>
 <div></div>
@@ -1472,7 +1544,7 @@ form.cubed {
 <div></div>
 <div></div>
 </div>
-<div class="cubed wall paper2 south horizontal pole " style="left: 480px; top: 800px; --width: 100px; --height: 20px; --depth: 110px; --arg0: url('../assets/images/skit på dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
+<div class="cubed wall paper2 south horizontal pole " style="left: 480px; top: 800px; --width: 100px; --height: 20px; --depth: 110px; --arg0: url('../assets/images/skit pÃ¥ dig.webp'); --arg1: 100px 100px; --arg2: 100px 100px; ">
 <div></div>
 <div></div>
 <div></div>
@@ -1733,6 +1805,16 @@ form.cubed {
 <a href="./remove.php?id=hjejhee"></a>
 </div>
 </div>
+<div class="cubed tree furniture " style="--rotation: -80.0; left: 1000px; top: 1000px; --width: 50px; --height: 100px; --depth: 80px; ">
+<div>
+<a href="./remove.php?id=hjejhee8228"></a>
+</div>
+</div>
+<div class="cubed tree furniture " style="--rotation: -80.0; left: 1100px; top: 1100px; --width: 50px; --height: 100px; --depth: 80px; ">
+<div>
+<a href="./remove.php?id=hjejhee8228"></a>
+</div>
+</div>
 <div class="cubed table furniture " style="--rotation: 30.0; left: 0px; top: 0px; --width: 60px; --height: 100px; --depth: 40px; ">
 <div>
 <a href="./remove.php?id=hjejhee2"></a>
@@ -1788,6 +1870,8 @@ form.cubed {
 <input id="furniture-shelf" type="radio" name="furniture" value="shelf">
 <label for="furniture-drawers">Drawers</label>
 <input id="furniture-drawers" type="radio" name="furniture" value="drawers">
+<label for="furniture-tree">Tree</label>
+<input id="furniture-tree" type="radio" name="furniture" value="tree">
 </fieldset>
     <label for="rotation">Rotation</label>
     <input type="text" name="rotation">

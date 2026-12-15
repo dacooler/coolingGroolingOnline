@@ -6,13 +6,14 @@
             <img class="title" src="./assets/images/cooltext.gif">
             <img class="title" src="./assets/images/number2.gif">
             <div class="undertext">
-              <h2>CERTIFIED FOR REAL</h2>
+              <h2>CHRISTMAS IS GOING TO !!!</h2>
             </div>
           </div>
           <?php
             echo date("Y-M-d D \W\k W");
           ?>
         </div>
+        <img class="tree" src="./assets/images/christmas/tree.png">
         <div class="GoNavigate">
           <a href="navigation/"> GO NAVIGATE!!! </a>
           <div class="arrow a1"></div>

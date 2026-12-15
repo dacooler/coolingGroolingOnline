@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="./src/titleStyle.css">
   <link rel="stylesheet" href="./src/buttonsStyle.css">
   <link rel="stylesheet" href="./styles/utilstyle.css">
+  <link rel="stylesheet" href="./src/xmasstyle.css">
   <style>
     <?php
       require("./styles/OctedStyle.php");

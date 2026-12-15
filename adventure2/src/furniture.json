@@ -68,5 +68,19 @@
         "css_classes": [
             "drawers"
         ]
+    },
+    {
+        "type": "tree",
+        "size": {
+            "width": 50,
+            "height": 100,
+            "depth": 80
+        },
+        "divs": 1,
+        "has_collision": false,
+        "height_difference": 0,
+        "css_classes": [
+            "tree"
+        ]
     }
 ]
